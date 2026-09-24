@@ -1,6 +1,6 @@
 # Oğuzhan Tanrıkulu
 
-MSc Artificial Intelligence graduate focused on empirical AI research, multimodal evaluation, model robustness, and reproducible ML experimentation.
+MSc Artificial Intelligence graduate (University of Surrey, 2026) focused on empirical AI research, multimodal evaluation, model robustness, and reproducible ML experimentation.
 
 My current work is moving from applied ML projects toward open AI research, especially around:
 
@@ -10,10 +10,15 @@ My current work is moving from applied ML projects toward open AI research, espe
 * reproducible experiment pipelines
 * failure analysis and robustness-oriented benchmarking
 
+## Education
+
+* **MSc Artificial Intelligence**, University of Surrey, UK (graduated May 2026)
+  Dissertation supervised by [Dr Diptesh Kanojia](https://www.surrey.ac.uk/people/diptesh-kanojia) (NICE Research): a review and cross-dataset benchmark of the TRACE framework for multimodal hate detection ([Koushik et al., AAAI 2026](https://arxiv.org/abs/2504.17902)) on FHM, HarMeme and PrideMM, compared against zero-shot vision-language model baselines.
+
 ## Selected repositories
 
 * [`context-augmented-meme-safety-eval`](https://github.com/oguzhantanrikulu/context-augmented-meme-safety-eval)
-  Multimodal safety evaluation pipeline with staged evidence construction, VLM captioning, caption selection, CLIP-family classification, zero-shot baselines, and failure-mode analysis.
+  Multimodal safety evaluation pipeline with staged evidence construction, VLM captioning, caption selection, CLIP-family classification, zero-shot baselines, and failure-mode analysis. Grew out of my MSc dissertation.
 
 * [`biomedical-abbreviation-ner`](https://github.com/oguzhantanrikulu/biomedical-abbreviation-ner)
   Reproducible biomedical NER benchmark with CRF, Linear-SVC, BiLSTM, BERT/RoBERTa, dataset-overlap audit, and decontaminated-train sensitivity analysis.
@@ -25,18 +30,7 @@ My current work is moving from applied ML projects toward open AI research, espe
 
 I am especially interested in research projects where model performance needs to be interpreted carefully: cases involving noisy inputs, multimodal context, shortcut learning, dataset artefacts, or safety-relevant failure modes.
 
+## Contact
 
-<!--
-**oguzhantanrikulu/oguzhantanrikulu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Email: [oguzhantanrikulu@gmail.com](mailto:oguzhantanrikulu@gmail.com)
+* LinkedIn: [linkedin.com/in/oguzhantanrikulu](https://www.linkedin.com/in/oguzhantanrikulu)
