@@ -1,42 +1,31 @@
 # Oğuzhan Tanrıkulu
 
-MSc Artificial Intelligence graduate focused on empirical AI research, multimodal evaluation, model robustness, and reproducible ML experimentation.
+**Applied AI, research engineering and experimental machine learning.**
 
-My current work is moving from applied ML projects toward open AI research, especially around:
+I build document-grounded software and run controlled NLP / vision–language experiments. My work connects practical Python engineering with evaluation, reproducibility and inspectable evidence.
 
-* multimodal safety and harmful-content evaluation
-* vision-language model evaluation
-* dataset quality and leakage audits
-* reproducible experiment pipelines
-* failure analysis and robustness-oriented benchmarking
+[Portfolio](https://oguzhantanrikulu.github.io/) · [Research](https://oguzhantanrikulu.github.io/research/index.html) · [Role-focused CVs](https://oguzhantanrikulu.github.io/cv/index.html) · [LinkedIn](https://www.linkedin.com/in/oguzthan/) · [Email](mailto:oguzhantanrikulu@gmail.com)
 
-## Selected repositories
+## Selected evidence
 
-* [`context-augmented-meme-safety-eval`](https://github.com/oguzhantanrikulu/context-augmented-meme-safety-eval)
-  Multimodal safety evaluation pipeline with staged evidence construction, VLM captioning, caption selection, CLIP-family classification, zero-shot baselines, and failure-mode analysis.
-
-* [`biomedical-abbreviation-ner`](https://github.com/oguzhantanrikulu/biomedical-abbreviation-ner)
-  Reproducible biomedical NER benchmark with CRF, Linear-SVC, BiLSTM, BERT/RoBERTa, dataset-overlap audit, and decontaminated-train sensitivity analysis.
-
-* [`vehicle-reid-experiment-tuning`](https://github.com/oguzhantanrikulu/vehicle-reid-experiment-tuning)
-  Controlled computer-vision experiment archive on the VeRi benchmark, covering backbone comparison, augmentation, learning-rate, batch-size, and optimizer tuning.
+| Work | What it demonstrates | Start here |
+|---|---|---|
+| **CaseTrail** | FastAPI / PostgreSQL / React application; document evidence, citation checks, human review and evaluation | [Engineering case study](https://oguzhantanrikulu.github.io/work/casetrail.html) — private development; current status on the page |
+| **Context-augmented meme safety evaluation** | Multimodal experiments, protocol audit, calibration and reproducible result records | [Repository](https://github.com/oguzhantanrikulu/context-augmented-meme-safety-eval) |
+| **Biomedical abbreviation NER** | Sequence-labelling baselines, feature engineering, entity-level evaluation and overlap analysis | [Repository](https://github.com/oguzhantanrikulu/biomedical-abbreviation-ner) |
+| **Vehicle re-identification** | Computer-vision experiments, camera-aware retrieval evaluation and tuning analysis | [Repository](https://github.com/oguzhantanrikulu/vehicle-reid-experiment-tuning) |
+| **CnCNet upstream fix** | Native-library debugging and Wine / CrossOver compatibility, preserving Windows behaviour | [Merged PR #1064](https://github.com/CnCNet/xna-cncnet-client/pull/1064) |
 
 ## Research direction
 
-I am especially interested in research projects where model performance needs to be interpreted carefully: cases involving noisy inputs, multimodal context, shortcut learning, dataset artefacts, or safety-relevant failure modes.
+My Surrey MSc dissertation, *Multimodal Hate and Harmful Meme Detection via Context Construction*, used the supervisors’ CAMU / TRACE work as its methodological reference. My subsequent work includes reproduction and functional audits, controlled Gemma / Qwen adaptation and training-data selection, and model behaviour under fixed human-review capacity.
 
+Public experiment packages and unpublished follow-up studies have different evidence and release statuses. The [research overview](https://oguzhantanrikulu.github.io/research/index.html) explains that distinction and the attribution.
 
-<!--
-**oguzhantanrikulu/oguzhantanrikulu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Background
 
-Here are some ideas to get you started:
+- MSc Artificial Intelligence, University of Surrey; postgraduate study in Data Science and Business Analytics; Bachelor’s Degree in Management Information Systems.
+- Paid junior data-science experience at DataSprints / Dadosfera and project-based ticket-sales analytics at Biletinial.
+- Practical digital-systems and operations experience in a family clothing business.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Based in **Türkiye**, open to UK and European opportunities in applied AI, research engineering, data science and funded research.
