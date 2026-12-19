@@ -2,30 +2,33 @@
 
 **Applied AI & Research Engineering**
 
-I study which cases reach a human reviewer when there is more work than time. I also build tools that let reviewers check a model’s output against the source document.
+I build AI applications and study how models behave across datasets and evaluation protocols. In content moderation, I ask which cases reach reviewers when time is limited. In document review, I build tools to help them check a model’s claims against the source.
 
-[Portfolio](https://oguzhantanrikulu.github.io/) · [Research](https://oguzhantanrikulu.github.io/research/index.html) · [CV](https://oguzhantanrikulu.github.io/cv/index.html) · [LinkedIn](https://www.linkedin.com/in/oguzthan/) · [Email](mailto:oguzhantanrikulu@gmail.com)
+[Portfolio](https://oguzhantanrikulu.github.io/) · [Research](https://oguzhantanrikulu.github.io/research/index.html) · [LinkedIn](https://www.linkedin.com/in/oguzthan/) · [Email](mailto:oguzhantanrikulu@gmail.com)
 
 ## Selected work
 
-| Work | Evidence |
+| Project | What I built or tested |
 | --- | --- |
-| [Harmful-meme classification](https://github.com/oguzhantanrikulu/context-augmented-meme-safety-eval) | I audited decision thresholds across 78 archived result records and separated calibration from test evaluation. |
-| [CaseTrail](https://oguzhantanrikulu.github.io/work/casetrail.html#public-results) | I built a document review application with FastAPI, PostgreSQL and React. The public case study shows how a correctly located passage can still yield the wrong supplier value. |
-| [Biomedical abbreviation recognition](https://github.com/oguzhantanrikulu/biomedical-abbreviation-ner/blob/main/docs/dataset_quality.md) | After I removed 13 duplicate or overlapping training rows, RoBERTa’s entity-level micro-F1 fell from 0.8754 to 0.8609 in one rerun. The CRF score stayed close to 0.802. |
-| [Vehicle re-identification](https://github.com/oguzhantanrikulu/vehicle-reid-experiment-tuning) | Two retrieval experiments ranked differently depending on whether I measured the first result or the full ranked list. |
-| [CnCNet on macOS](https://github.com/CnCNet/xna-cncnet-client/pull/1064) | I reproduced a Wine/CrossOver startup failure, submitted a patch and tested the maintainer’s revised build on the affected Mac. |
+| [CaseTrail](https://oguzhantanrikulu.github.io/work/casetrail.html) | I built a document review app with FastAPI, PostgreSQL and React. I tested that retrying a saved decision after a lost response left a single history entry. The [18-PDF pilot](https://oguzhantanrikulu.github.io/work/casetrail.html#public-results) examines where extraction failed. |
+| [CnCNet · merged PR #1064](https://github.com/CnCNet/xna-cncnet-client/pull/1064) | I reproduced a startup crash under Wine, contributed a C# fix for DLL loading and tested the maintainer’s revised build in CrossOver on macOS. |
+| [Multimodal evaluation](https://github.com/oguzhantanrikulu/context-augmented-meme-safety-eval#review-load-at-a-fixed-threshold) | In 76 of 78 archived results, a threshold of 0.5 would have sent more than 20% of the batch to reviewers. I published the code to reproduce the calculation. |
+| [Biomedical NLP](https://github.com/oguzhantanrikulu/biomedical-abbreviation-ner/blob/main/docs/dataset_quality.md) | After I removed 13 duplicate or overlapping training rows, RoBERTa’s entity-level micro-F1 fell from 0.8754 to 0.8609 in one rerun. The CRF stayed near 0.802. |
+| [Vehicle re-identification](https://github.com/oguzhantanrikulu/vehicle-reid-experiment-tuning) | On VeRi, one run returned the correct car first more often. The other achieved higher mean average precision across the ranked list. |
 
 ## Research
 
-My MSc dissertation at the University of Surrey built on the CAMU / TRACE method for harmful-meme classification. I investigated whether generated descriptions help classifiers interpret images. In subsequent independent work, I asked how changing the negative examples used in training affects the cases that reach reviewers under a fixed budget.
+At the University of Surrey, I studied how generated image descriptions affect harmful meme detection, building on CAMU / TRACE. In [follow-up experiments](https://oguzhantanrikulu.github.io/#note-sampling), I tested how the choice of negative training examples changes which comments make it into a limited review queue.
 
-[Research overview](https://oguzhantanrikulu.github.io/research/index.html)
+## Tools
+
+- **AI and data science** · Python, PyTorch, Transformers, scikit-learn, pandas and SQL
+- **Applications and testing** · FastAPI, PostgreSQL, React, TypeScript, Docker, pytest and Playwright
 
 ## Background
 
-I studied information systems, business analytics, data science and AI. My paid data-science work at DataSprints and Biletinial included industrial modelling, healthcare analytics and commercial ticket-sales data. I also have family-business experience in digital systems and operations.
+At DataSprints I worked on industrial modelling and healthcare analytics. At Biletinial I forecast daily cinema ticket sales by film. I also work on design and digital systems in my family’s schoolwear business.
 
-[Academic foundations and practice](https://oguzhantanrikulu.github.io/foundations.html) · [Background](https://oguzhantanrikulu.github.io/about.html)
+[Experience and education](https://oguzhantanrikulu.github.io/about.html) · [Design and music](https://oguzhantanrikulu.github.io/#creative)
 
-Based in Bursa, Türkiye. Interested in applied AI and research engineering in the UK and across Europe.
+Based in Bursa and London. Open to work in Türkiye, the UK and across Europe.
