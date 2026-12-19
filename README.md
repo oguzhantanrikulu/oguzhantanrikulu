@@ -2,7 +2,7 @@
 
 **Applied AI & Research Engineering**
 
-I build AI applications and study how models behave across datasets and evaluation protocols. In content moderation, I ask which cases reach reviewers when time is limited. In document review, I test whether a model’s quotation actually supports its answer.
+I build software for document review and study how AI models use images and text. I’m interested in the decisions people make with those models. Does a quoted passage support a claim? Which cases reach a reviewer when time is limited?
 
 [Portfolio](https://oguzhantanrikulu.github.io/) · [Research](https://oguzhantanrikulu.github.io/research/index.html) · [LinkedIn](https://www.linkedin.com/in/oguzthan/) · [Email](mailto:oguzhantanrikulu@gmail.com)
 
@@ -10,24 +10,27 @@ I build AI applications and study how models behave across datasets and evaluati
 
 | Project | What I built or tested |
 | --- | --- |
-| [CaseTrail v1](https://oguzhantanrikulu.github.io/work/casetrail.html) | I built a supplier review app with FastAPI, PostgreSQL and React. Across 18 PDF inputs, the source check removed all 14 false alerts and suppressed 8 of the 9 conflicts RoBERTa had correctly flagged. [Replay three examples](https://oguzhantanrikulu.github.io/work/casetrail.html#demo) · [Compare the results](https://oguzhantanrikulu.github.io/work/casetrail.html#compare) |
-| [CnCNet · merged PR #1064](https://github.com/CnCNet/xna-cncnet-client/pull/1064) | I reproduced a startup crash under Wine, contributed a C# fix for DLL loading and tested the maintainer’s revised build in CrossOver on macOS. |
-| [Multimodal evaluation](https://github.com/oguzhantanrikulu/context-augmented-meme-safety-eval#review-load-at-a-fixed-threshold) | In 76 of 78 archived results, a threshold of 0.5 would have sent more than 20% of the batch to reviewers. I published the code to reproduce the calculation. |
-| [Biomedical NLP](https://github.com/oguzhantanrikulu/biomedical-abbreviation-ner/blob/main/docs/dataset_quality.md) | After I removed 13 duplicate or overlapping training rows, RoBERTa’s entity-level micro-F1 fell from 0.8754 to 0.8609 in one rerun. The CRF stayed near 0.802. |
-| [Vehicle re-identification](https://github.com/oguzhantanrikulu/vehicle-reid-experiment-tuning) | On VeRi, one run returned the correct car first more often. The other achieved higher mean average precision across the ranked list. |
+| [CaseTrail v1](https://oguzhantanrikulu.github.io/work/casetrail.html) | I built a PDF review app with FastAPI, PostgreSQL and React. I tested how source checks affect conflict detection across 18 PDF inputs. [Demo](https://oguzhantanrikulu.github.io/work/casetrail.html#demo) · [Results](https://oguzhantanrikulu.github.io/work/casetrail.html#compare) |
+| [CnCNet · PR #1064](https://github.com/CnCNet/xna-cncnet-client/pull/1064) | I reproduced a Wine crash on macOS, proposed a C# patch and tested the maintainer’s revision. The PR was merged. |
+| [Multimodal AI](https://github.com/oguzhantanrikulu/context-augmented-meme-safety-eval#review-load-at-a-fixed-threshold) | At a threshold of 0.5, flags exceeded a hypothetical 20% review budget in 76 of 78 archived results. |
+| [Biomedical NLP](https://github.com/oguzhantanrikulu/biomedical-abbreviation-ner/blob/main/docs/dataset_quality.md) | I removed 13 duplicate or overlapping training rows. RoBERTa’s micro-F1 fell from 0.8754 to 0.8609 in one rerun. |
+| [Vehicle search](https://github.com/oguzhantanrikulu/vehicle-reid-experiment-tuning) | I compared two VeRi runs. One led on the first match, the other on mean average precision. |
 
 ## Research
 
-At the University of Surrey, I studied how generated image descriptions affect harmful meme detection, building on CAMU / TRACE. In [follow-up experiments](https://oguzhantanrikulu.github.io/#note-sampling), I tested how the choice of negative training examples changes which comments make it into a limited review queue.
+For my MSc at the University of Surrey, I studied how generated descriptions affect harmful meme detection, building on CAMU / TRACE. In [follow-up experiments](https://oguzhantanrikulu.github.io/#note-sampling), I tested how the choice of training examples changes which comments reach a reviewer.
 
-## Tools
+## Tools and methods
 
-- **AI and data science** · Python, PyTorch, Transformers, scikit-learn, pandas and SQL
-- **Applications and testing** · FastAPI, PostgreSQL, React, TypeScript, Docker, pytest and Playwright
+- **Machine learning** · Python, PyTorch, Transformers, scikit-learn
+- **Research** · Multimodal learning, NLP, experimental design, model evaluation
+- **Data science** · SQL, pandas, NumPy, feature engineering, statistical analysis
+- **Software** · FastAPI, PostgreSQL, React, TypeScript, Docker
+- **Testing** · pytest, Playwright, integration testing, data validation
 
 ## Background
 
-At DataSprints I worked on industrial modelling and healthcare analytics. At Biletinial I forecast daily cinema ticket sales by film. I also work on design and digital systems in my family’s schoolwear business.
+At DataSprints I worked on industrial modelling and healthcare analytics. At Biletinial I forecast daily cinema ticket sales. I also design catalogues for my family’s schoolwear business and play guitar.
 
 [Experience and education](https://oguzhantanrikulu.github.io/about.html) · [Design and music](https://oguzhantanrikulu.github.io/#creative)
 
