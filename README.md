@@ -18,7 +18,7 @@ I build software for document review and study how AI models use images and text
 
 ## Research
 
-For my MSc at the University of Surrey, I studied how generated descriptions affect harmful meme detection, building on CAMU / TRACE. In [follow-up experiments](https://oguzhantanrikulu.github.io/#note-sampling), I tested how the choice of training examples changes which comments reach a reviewer.
+For my MSc at the University of Surrey, I studied how generated descriptions affect harmful meme detection, building on CAMU / TRACE. My [independent research](https://oguzhantanrikulu.github.io/research/index.html#independent) explores how training data and moderation policies shape which cases reach human reviewers.
 
 ## Tools and methods
 
