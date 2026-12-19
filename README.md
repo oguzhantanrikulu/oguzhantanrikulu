@@ -2,7 +2,7 @@
 
 **Applied AI & Research Engineering**
 
-I build AI applications and study how models behave across datasets and evaluation protocols. In content moderation, I ask which cases reach reviewers when time is limited. In document review, I build tools to help them check a model’s claims against the source.
+I build AI applications and study how models behave across datasets and evaluation protocols. In content moderation, I ask which cases reach reviewers when time is limited. In document review, I test whether a model’s quotation actually supports its answer.
 
 [Portfolio](https://oguzhantanrikulu.github.io/) · [Research](https://oguzhantanrikulu.github.io/research/index.html) · [LinkedIn](https://www.linkedin.com/in/oguzthan/) · [Email](mailto:oguzhantanrikulu@gmail.com)
 
@@ -10,7 +10,7 @@ I build AI applications and study how models behave across datasets and evaluati
 
 | Project | What I built or tested |
 | --- | --- |
-| [CaseTrail](https://oguzhantanrikulu.github.io/work/casetrail.html) | I built a document review app with FastAPI, PostgreSQL and React. I tested that retrying a saved decision after a lost response left a single history entry. The [18-PDF pilot](https://oguzhantanrikulu.github.io/work/casetrail.html#public-results) examines where extraction failed. |
+| [CaseTrail v1](https://oguzhantanrikulu.github.io/work/casetrail.html) | I built a supplier review app with FastAPI, PostgreSQL and React. Across 18 PDF inputs, the source check removed all 14 false alerts and suppressed 8 of the 9 conflicts RoBERTa had correctly flagged. [Replay three examples](https://oguzhantanrikulu.github.io/work/casetrail.html#demo) · [Compare the results](https://oguzhantanrikulu.github.io/work/casetrail.html#compare) |
 | [CnCNet · merged PR #1064](https://github.com/CnCNet/xna-cncnet-client/pull/1064) | I reproduced a startup crash under Wine, contributed a C# fix for DLL loading and tested the maintainer’s revised build in CrossOver on macOS. |
 | [Multimodal evaluation](https://github.com/oguzhantanrikulu/context-augmented-meme-safety-eval#review-load-at-a-fixed-threshold) | In 76 of 78 archived results, a threshold of 0.5 would have sent more than 20% of the batch to reviewers. I published the code to reproduce the calculation. |
 | [Biomedical NLP](https://github.com/oguzhantanrikulu/biomedical-abbreviation-ner/blob/main/docs/dataset_quality.md) | After I removed 13 duplicate or overlapping training rows, RoBERTa’s entity-level micro-F1 fell from 0.8754 to 0.8609 in one rerun. The CRF stayed near 0.802. |
