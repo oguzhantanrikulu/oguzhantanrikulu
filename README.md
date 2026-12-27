@@ -10,7 +10,7 @@ I build software for document review and study how AI models use images and text
 
 | Project | What I built or tested |
 | --- | --- |
-| [CaseTrail v1](https://oguzhantanrikulu.github.io/work/casetrail.html) | I built a PDF review app with FastAPI, PostgreSQL and React. I tested how source checks affect conflict detection across 18 PDF inputs. [Demo](https://oguzhantanrikulu.github.io/work/casetrail.html#demo) · [Results](https://oguzhantanrikulu.github.io/work/casetrail.html#compare) |
+| [CaseTrail v1](https://oguzhantanrikulu.github.io/work/casetrail.html) | I built CaseTrail with FastAPI, PostgreSQL and React so reviewers could check supplier details against the original PDF. On 18 PDF inputs, a source check removed 14 false alerts and suppressed eight of nine true ones. [Demo](https://oguzhantanrikulu.github.io/work/casetrail.html#demo) · [Results](https://oguzhantanrikulu.github.io/work/casetrail.html#compare) · [Code & tests](https://oguzhantanrikulu.github.io/work/casetrail.html#reproduce) |
 | [CnCNet · PR #1064](https://github.com/CnCNet/xna-cncnet-client/pull/1064) | I reproduced a Wine crash on macOS, proposed a C# patch and tested the maintainer’s revision. The PR was merged. |
 | [Multimodal AI](https://github.com/oguzhantanrikulu/context-augmented-meme-safety-eval#review-load-at-a-fixed-threshold) | At a threshold of 0.5, flags exceeded a hypothetical 20% review budget in 76 of 78 archived results. |
 | [Biomedical NLP](https://github.com/oguzhantanrikulu/biomedical-abbreviation-ner/blob/main/docs/dataset_quality.md) | I removed 13 duplicate or overlapping training rows. RoBERTa’s micro-F1 fell from 0.8754 to 0.8609 in one rerun. |
