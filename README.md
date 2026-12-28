@@ -34,4 +34,4 @@ At DataSprints I worked on industrial modelling and healthcare analytics. At Bil
 
 [Experience and education](https://oguzhantanrikulu.github.io/about.html) · [Design and music](https://oguzhantanrikulu.github.io/#creative)
 
-Based in Bursa and London. Open to work in Türkiye, the UK and across Europe.
+Guildford, UK · Available immediately · Open to relocation across the UK.
